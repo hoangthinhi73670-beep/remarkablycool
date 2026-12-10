@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'cool-gadgets',
       description: 'Cool Gadgets articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Experience Gifts',
+      slug: 'experience-gifts',
+      description: 'Experience Gifts articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Gifts for Kids',
+      slug: 'gifts-for-kids',
+      description: 'Gifts for Kids articles and buying advice',
+    },
   ],
 };
 

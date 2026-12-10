@@ -33,5 +33,27 @@
       "everyday carry gear",
       "smart home gadgets"
     ]
+  },
+  {
+    "slug": "experience-gifts",
+    "name": "Experience Gifts",
+    "keywords": [
+      "experience gift ideas",
+      "days out gift guide",
+      "experience vouchers guide",
+      "adventure gift ideas",
+      "concert experience gifts"
+    ]
+  },
+  {
+    "slug": "gifts-for-kids",
+    "name": "Gifts for Kids",
+    "keywords": [
+      "gifts for kids by age",
+      "best toys gift guide",
+      "kids birthday gift ideas",
+      "stem toys gift guide",
+      "screen free kids gifts"
+    ]
   }
 ]
