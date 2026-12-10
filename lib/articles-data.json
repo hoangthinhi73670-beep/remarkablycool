@@ -1,36 +1,39 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "cool-gifts-under-30",
+    "title": "Cool Gifts Under £30 That Don't Look Cheap",
+    "date": "2026-12-08",
+    "category": "top-gifts",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "gifts",
+      "budget",
+      "gadgets",
+      "ideas"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
+    "author": "RemarkablyCool Editors",
+    "featuredImage": "https://images.unsplash.com/photo-1608755727748-dfa2e44f255b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxnaWZ0JTIwaWRlYXMlMjBnYWRnZXRzfGVufDB8MHx8fDE3OTY5MTczNzF8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The £30 sweet spot, curated for the hard-to-impress: tactile upgrades, quiet luxuries and the specific obsessions that make a gift feel expensive regardless of price.",
+    "content": "# Cool Gifts Under £30 That Don't Look Cheap\n\nThere's a specific skill to sub-£30 gifting: avoid anything that announces its price. The list below works because every item feels *specific* — and specificity reads as expensive.\n\n## The Tactile Upgrades (Universally Safe)\n\n- **A genuinely good pocket knife** (sub-£30 knives exist and get used daily)\n- **Heavyweight cotton tote or waxed-canvas pouch** — weight reads as quality\n- **A proper mechanical keyboard keycap set or desk pad** for the desk-bound\n- **Merino wool socks, several pairs boxed** — the \"boring\" gift that gets thanked for years\n\n## The Quiet Luxuries\n\n- **A single great bar of chocolate from a serious maker** + a handwritten card — outranks a £60 generic hamper\n- **Loose-leaf tea + a glass pot** — the ritual is the gift\n- **A good pencil case, filled properly** — artists and engineers alike feel seen\n\n## The Specific-Obsession Plays (Where £30 Beats £100)\n\nThe magic move: go one level deeper into their hobby than they'd go themselves.\n\n| If they... | Give... |\n|---|---|\n| Run | A running belt + anti-chafe balm — the unglamorous kit runners actually need |\n| Cook | A microplane + a jar of flaky salt — instant kitchen upgrade |\n| Game | A quality controller stand + gift card combo |\n| Read | A book light that clips anywhere + a metal bookmark |\n| Coffee | A precision pour-over cone + filters |\n\nThe pattern: **consumables + one permanent object**. The object makes it feel substantial; the consumable makes it immediately used.\n\n## What To Avoid at This Price\n\nAnything with a screen, anything branded \"gift set\" (you're paying for cellophane), and anything whose main feature is size. Under £30, small and excellent beats large and adequate — every time.\n\n## The Presentation Multiplier\n\n£8 of kraft paper, ribbon and a real card takes a £22 gift to a £60 experience. That's the highest ROI line in this entire article — gift perception is packaging plus specificity, and you now control both.\n\n---\n\n*Cover photo: Photo by Nina Mercado on Unsplash*",
     "rating": 4.7,
-    "price": "$299",
+    "price": "£12–£30",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "gifts-for-hobbyists-match-obsession",
+    "title": "Gifts for Hobbyists: Match Their Obsession",
+    "date": "2026-12-09",
+    "category": "gift-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "gifts",
+      "hobbies",
+      "guide",
+      "niche"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "RemarkablyCool Editors",
+    "featuredImage": "https://images.unsplash.com/photo-1453834190665-46ff0a1fbd5a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxnaWZ0JTIwaWRlYXMlMjBnYWRnZXRzfGVufDB8MHx8fDE3OTY5MTczNzF8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The formula for gifting hobbyists without becoming one: consumables, upgrades one tier above what they own, and the gear they'd never justify buying themselves.",
+    "content": "# Gifts for Hobbyists: Match Their Obsession\n\nGifting a hobbyist is a minefield: they've researched their field for years, and they already own the obvious things. But that research is exactly what makes them the easiest person to buy for — if you use the right formula.\n\n## The Three Safe Categories\n\n### 1. Consumables (The Impossible-to-Get-Wrong Zone)\n\nEvery hobby burns through supplies, and hobbyists chronically under-buy the good ones. Coffee beans, art supplies, fishing flies, guitar picks, running nutrition, fermenting salts, sketchbooks. **Rule: one tier above what they normally buy themselves.** The £12 sketchbook instead of the £6 one. You're not competing with their knowledge — you're upgrading their habit.\n\n### 2. The One-Tier-Up Upgrade\n\nThey own the entry version of everything. Gift the enthusiast version of *one small item*: the brass pen, the ceramic pour-over, the quality filament, the good chef's apron. Small object, higher tier — this is where \"thoughtful\" actually lives.\n\n### 3. The Unjustifiable Indulgence\n\nEvery hobby has gear that's delightful but impossible to self-justify: the ridiculous enamel pin of their favourite obscure thing, the handmade leather holder, the beautiful-but-impractical version of a practical object. Hobbyists never buy these. That's the point.\n\n## The Recon Method\n\nYou don't need their knowledge — you need their subreddit. Ten minutes in a hobby's community reveals: which brands get recommended, which \"gifts\" get politely returned, and the running joke items that insiders secretly want. Buy what the forum recommends; avoid what the forum mocks.\n\n## The Universal Fallback\n\n**A gift card to their specialist retailer + one small physical item from the same shop.** The card respects their expertise (they'll choose better than you ever could); the small item makes it feel like a gift rather than a transaction.\n\n## The One Rule\n\nNever buy a hobbyist the *tool* at the centre of their craft (their rod, their lens, their instrument — the deeply personal kit). Buy the things around the craft: the consumables, the storage, the comfort, the upgrade. The centre is theirs. The orbit is yours.\n\n---\n\n*Cover photo: Photo by David Everett Strickler on Unsplash*",
+    "rating": 4.5,
     "pinned": false
   }
 ]
