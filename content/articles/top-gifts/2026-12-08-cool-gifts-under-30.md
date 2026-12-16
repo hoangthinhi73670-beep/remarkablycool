@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["gifts", "budget", "gadgets", "ideas"]
 rating: 4.7
 price: "£12–£30"
-featuredImage: "https://images.unsplash.com/photo-1608755727748-dfa2e44f255b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxnaWZ0JTIwaWRlYXMlMjBnYWRnZXRzfGVufDB8MHx8fDE3OTY5MTczNzF8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/top-gifts/seed_7d016dd109.jpg"
 pinned: true
 ---
 

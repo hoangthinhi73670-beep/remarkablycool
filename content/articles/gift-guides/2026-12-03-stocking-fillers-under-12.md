@@ -6,7 +6,7 @@ category: "gift-guides"
 author: "RemarkablyCool Editors"
 date: "2026-12-03"
 tags: ["stocking fillers", "christmas", "gifts", "budget"]
-featuredImage: "https://images.unsplash.com/photo-1647221598398-934ed5cb0e4f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGdpZnQlMjBib3h8ZW58MHwwfHx8MTc5NjkxODk2Nnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gift-guides/seed_e79b771890.jpg"
 ---
 
 # Stocking Fillers: 20 Ideas Under £12

@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["edc", "everyday carry", "gear", "gifts"]
 rating: 4.0
 price: "from £10"
-featuredImage: "https://images.unsplash.com/photo-1593522427820-c35045888f11?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxjb2xvcmZ1bCUyMGdpZnQlMjBib3h8ZW58MHwwfHx8MTc5NjkxODk2Nnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/top-gifts/seed_00abeba4f9.jpg"
 ---
 
 # Everyday Carry: Upgrading the Pocket Essentials

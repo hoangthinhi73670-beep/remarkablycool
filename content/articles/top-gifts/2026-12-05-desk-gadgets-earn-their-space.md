@@ -8,7 +8,7 @@ date: "2026-12-05"
 tags: ["desk gadgets", "office", "review", "gifts"]
 rating: 4.1
 price: "from £8"
-featuredImage: "https://images.unsplash.com/photo-1610334186047-5722021ed028?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxjb2xvcmZ1bCUyMGdpZnQlMjBib3h8ZW58MHwwfHx8MTc5NjkxODk2Nnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/top-gifts/seed_a075fca44f.jpg"
 ---
 
 # Desk Gadgets: The Ones That Earn Their Desk Space

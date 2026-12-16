@@ -7,7 +7,7 @@ author: "RemarkablyCool Editors"
 date: "2026-12-02"
 tags: ["kids", "toys", "gifts", "ages"]
 rating: 4.0
-featuredImage: "https://images.unsplash.com/photo-1594913495702-0872744c6968?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxmYW1pbHklMjBleHBlcmllbmNlJTIwYWN0aXZpdHl8ZW58MHwwfHx8MTc5NjkyMTkxN3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gifts-for-kids/seed_bd0e1532ee.jpg"
 ---
 
 # Gifts for Kids by Age Group
