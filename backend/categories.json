@@ -1,59 +1,66 @@
-[
-  {
-    "slug": "top-gifts",
-    "name": "Top Gift Picks",
-    "keywords": [
-      "cool gifts under 30",
-      "best tech gifts",
-      "unusual gift ideas",
-      "trending gadgets",
-      "gifts for geeks",
-      "stocking fillers ideas"
-    ]
-  },
-  {
-    "slug": "gift-guides",
-    "name": "Gift Guides",
-    "keywords": [
-      "gift guide by hobby",
-      "gift ideas for men",
-      "gift ideas for women",
-      "secret santa guide",
-      "gifts for collectors",
-      "gifts for people who have everything"
-    ]
-  },
-  {
-    "slug": "cool-gadgets",
-    "name": "Cool Gadgets",
-    "keywords": [
-      "cool gadgets review",
-      "desk gadgets review",
-      "unique tech gifts",
-      "everyday carry gear",
-      "smart home gadgets"
-    ]
-  },
-  {
-    "slug": "experience-gifts",
-    "name": "Experience Gifts",
-    "keywords": [
-      "experience gift ideas",
-      "days out gift guide",
-      "experience vouchers guide",
-      "adventure gift ideas",
-      "concert experience gifts"
-    ]
-  },
-  {
-    "slug": "gifts-for-kids",
-    "name": "Gifts for Kids",
-    "keywords": [
-      "gifts for kids by age",
-      "best toys gift guide",
-      "kids birthday gift ideas",
-      "stem toys gift guide",
-      "screen free kids gifts"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "unusual gifts and cool gadgets",
+  "rss_sources": [
+    "https://www.gearpatrol.com/feed/",
+    "https://hiconsumption.com/feed/",
+    "https://www.themanual.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "top-gifts",
+      "name": "Top Gift Picks",
+      "keywords": [
+        "best unusual gifts",
+        "top gifts for geeks",
+        "best conversation starter gifts",
+        "gifts worth the money",
+        "best underrated gifts"
+      ]
+    },
+    {
+      "slug": "gift-guides",
+      "name": "Gift Guides",
+      "keywords": [
+        "gifts by interest guide",
+        "how to choose unusual gifts",
+        "gift budget guide",
+        "gifts for people who have everything",
+        "gift buying checklist"
+      ]
+    },
+    {
+      "slug": "cool-gadgets",
+      "name": "Cool Gadgets",
+      "keywords": [
+        "cool gadget honest review",
+        "gadget worth the money",
+        "best novelty gadgets",
+        "unusual gadget review",
+        "gadget desk setup"
+      ]
+    },
+    {
+      "slug": "experience-gifts",
+      "name": "Experience Gifts",
+      "keywords": [
+        "experience gift comparison",
+        "best experience gifts",
+        "experience vs physical gift",
+        "experience day worth it",
+        "best experience gifts uk"
+      ]
+    },
+    {
+      "slug": "gifts-for-kids",
+      "name": "Gifts for Kids",
+      "keywords": [
+        "best gifts for kids by age",
+        "educational gift comparison",
+        "toy value review",
+        "gifts kids actually use",
+        "best budget kids gifts"
+      ]
+    }
+  ]
+}

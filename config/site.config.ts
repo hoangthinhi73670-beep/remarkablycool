@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'Top Gift Picks',
       slug: 'top-gifts',
-      description: 'Top Gift Picks articles and buying advice',
+      description: 'Gifts people actually keep using',
     },
     {
       id: 'category-2',
       name: 'Gift Guides',
       slug: 'gift-guides',
-      description: 'Gift Guides articles and buying advice',
+      description: 'Matching the gift to the human',
     },
     {
       id: 'category-3',
       name: 'Cool Gadgets',
       slug: 'cool-gadgets',
-      description: 'Cool Gadgets articles and buying advice',
+      description: 'Gadgets reviewed for usefulness, not novelty',
     },
     {
       id: 'category-4',
       name: 'Experience Gifts',
       slug: 'experience-gifts',
-      description: 'Experience Gifts articles and buying advice',
+      description: 'Experiences compared on memory-per-pound',
     },
     {
       id: 'category-5',
       name: 'Gifts for Kids',
       slug: 'gifts-for-kids',
-      description: 'Gifts for Kids articles and buying advice',
+      description: 'Kids gifts rated by play-per-pound',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

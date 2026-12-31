@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["top-gifts","gadget"],
-    guides: ["gift-guide","occasion"],
+    destinations: ["top-gift","gadget","experience"],
+    guides: ["guide","gift"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Gifts Worth Giving',
-    heroFallbackDescription: 'Gift ideas and gadget finds for people who have everything.',
-    heroCtaText: 'Find Something Cool',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from RemarkablyCool.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Found',
-    featuredTitle: 'Remarkably Cool This Week',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Picked',
-    destinationsTitle: 'Top Gift Picks',
-    destinationsSubtitle: 'Our favourite finds, budget to premium',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Gift Guides tested side by side, priced honestly',
 
-    guidesEyebrow: 'Occasions',
-    guidesTitle: 'Gift Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Finds',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Unboxing Something Good',
-    emptyStateDescription: 'Fresh gift finds are being unwrapped right now.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Find Cooler Gifts',
-    newsletterDescription: 'Fresh gift ideas for people who have everything',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };
